@@ -35,7 +35,7 @@ you can also scan the **QR Code**:
 - Package Name: net.dinglisch.android.taskerm
 - Version: 6.8.1-beta
 - Version Code: 5457
-- Last Update: Tue Dec  1 13:05:28 UTC 2026
+- Last Update: Thu Dec  3 22:53:33 UTC 2026
 
 ## Google Play Version
 You can also [buy Tasker from Google Play Store](https://play.google.com/store/apps/details?id=net.dinglisch.android.taskerm&hl=en).
